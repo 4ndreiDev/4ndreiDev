@@ -1,4 +1,4 @@
-# Andrei Cimpoeru
+<img src="cabecera.svg" width="100%" alt="Andrei Cimpoeru, desarrollador backend Java">
 
 Desarrollador backend Java en Castellón. Trabajo con Spring Boot, microservicios y Kafka, ahora en proyectos para Inditex.
 
